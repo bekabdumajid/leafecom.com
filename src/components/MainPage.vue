@@ -38,21 +38,21 @@ const toggleMenu = () => {
 
                 <!-- DESKTOP BUTTON -->
                 <a
-                    href="#"
                     class="hidden cursor-pointer sm:flex
                  w-[138px] h-12
                  bg-black text-white
                  justify-center items-center
                  rounded-[42px]
                  font-semibold"
+                    href="#"
                 >
                     Book a call
                 </a>
 
                 <!-- HAMBURGER (MOBILE) -->
                 <button
-                    @click="toggleMenu"
                     class="sm:hidden cursor-pointer flex flex-col gap-1"
+                    @click="toggleMenu"
                 >
                     <span class="w-6 h-0.5 bg-black"></span>
                     <span class="w-6 h-0.5 bg-black"></span>
@@ -61,14 +61,13 @@ const toggleMenu = () => {
 
                 <div
                     v-if="isMenuOpen"
+                    class="fixed inset-0 z-40"
                     @click="isMenuOpen = false"
-                    class="fixed inset-0 z-40 sm:hidden"
                 ></div>
 
                 <!-- MOBILE DROPDOWN -->
                 <div
                     v-if="isMenuOpen"
-                    @click.stop
                     class="absolute top-24 left-1/2 -translate-x-1/2
                  w-[90%]
                  bg-[#f0fdfc]
@@ -77,18 +76,19 @@ const toggleMenu = () => {
                  p-6
                  flex flex-col gap-4
                  lg:hidden cursor-pointer"
+                    @click.stop
                 >
-                    <router-link @click="isMenuOpen = false" to="/aboutUs">About us</router-link>
-                    <router-link @click="isMenuOpen = false" to="/services">Services</router-link>
-                    <router-link @click="isMenuOpen = false" to="/projects">Projects</router-link>
-                    <router-link @click="isMenuOpen = false" to="/contact">Contact</router-link>
+                    <router-link to="/aboutUs" @click="isMenuOpen = false">About us</router-link>
+                    <router-link to="/services" @click="isMenuOpen = false">Services</router-link>
+                    <router-link to="/projects" @click="isMenuOpen = false">Projects</router-link>
+                    <router-link to="/contact" @click="isMenuOpen = false">Contact</router-link>
 
                     <a
-                        href="#"
                         class="mt-4 w-full h-12
                    bg-black text-white
                    flex justify-center items-center
                    rounded-[42px]"
+                        href="#"
                     >
                         Book a call
                     </a>
@@ -110,7 +110,7 @@ const toggleMenu = () => {
                 <!-- TEXT -->
                 <div class="w-full lg:w-1/2 space-y-6 text-center lg:text-left">
                     <h1
-                        class="font-outfit font-bold
+                        class="font-poppins font-bold
                    text-3xl sm:text-4xl lg:text-[56px]
                    leading-tight"
                     >
@@ -126,9 +126,9 @@ const toggleMenu = () => {
                 <!-- IMAGE -->
                 <div class="w-full lg:w-1/2 flex justify-center first-img">
                     <img
-                        src="/first.png"
                         alt=""
                         class="w-full max-w-[640px] lg:max-w-[520px] h-auto"
+                        src="/first.png"
                     />
                 </div>
 
@@ -140,6 +140,8 @@ const toggleMenu = () => {
 
 <style scoped>
 .first-img img {
-    filter: drop-shadow(10px 78px 85px rgba(1, 246, 111, 0.23)) drop-shadow(10px 154px 154px rgba(49, 251, 2, 0.2));
+    filter:
+    drop-shadow(0 38px 10px rgba(87, 90, 86, 0.2))
+    drop-shadow(0 38px 10px rgba(87, 90, 86, 0.2));
 }
 </style>
