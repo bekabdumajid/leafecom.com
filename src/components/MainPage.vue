@@ -9,7 +9,7 @@ const toggleMenu = () => {
 </script>
 
 <template>
-    <div class="bg-[#DDFFC4] min-h-screen">
+    <div class="bg-[#DDFFC4] pb-8 md:pb-20">
 
         <!-- HEADER -->
         <div class="flex justify-center pt-6 px-6">
@@ -98,7 +98,7 @@ const toggleMenu = () => {
         </div>
 
         <!-- HERO SECTION -->
-        <div class="flex justify-center mt-20">
+        <div class="flex justify-center mt-10 md:mt-20">
             <div
                 class="flex flex-col lg:flex-row
                gap-16
