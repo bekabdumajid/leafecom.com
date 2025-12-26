@@ -103,7 +103,7 @@ const toggleMenu = () => {
                 class="flex flex-col lg:flex-row
                gap-16
                w-full max-w-[1260px]
-               px-6
+               px-7
                items-center"
             >
 

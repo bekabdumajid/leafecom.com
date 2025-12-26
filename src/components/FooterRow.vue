@@ -3,7 +3,7 @@
 </script>
 
 <template>
-    <div class="bg-[#191F00] text-gray-400">
+    <div class="bg-[#191F00] text-gray-400 md:py-16">
         <!-- Container with mx-30 on large screens -->
         <div class="md:mx-10 lg:mx-40 py-6">
             <!-- Top section with logo and back to top -->
