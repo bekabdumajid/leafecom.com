@@ -29,11 +29,11 @@ const toggleMenu = () => {
                 </div>
 
                 <!-- DESKTOP MENU -->
-                <nav class="hidden cursor-pointer sm:flex sm:gap-4 md:gap-12 lg:gap-16 sm:text-[16px] md:text-lg">
-                    <router-link to="/aboutUs">About us</router-link>
-                    <router-link to="/services">Services</router-link>
-                    <router-link to="/projects">Projects</router-link>
-                    <router-link to="/contact">Contact</router-link>
+                <nav class="hidden cursor-pointer sm:flex sm:gap-3 md:gap-11 lg:gap-16 sm:text-[16px] md:text-lg">
+                    <a href="#aboutUs">About us</a>
+                    <a href="#services">Services</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#team">Our team</a>
                 </nav>
 
                 <!-- DESKTOP BUTTON -->
@@ -44,7 +44,7 @@ const toggleMenu = () => {
                  justify-center items-center
                  rounded-[42px]
                  font-semibold"
-                    href="#"
+                    href="https://calendly.com/leafecom"
                 >
                     Book a call
                 </a>
@@ -61,7 +61,7 @@ const toggleMenu = () => {
 
                 <div
                     v-if="isMenuOpen"
-                    class="fixed inset-0 z-40"
+                    class="fixed z-40"
                     @click="isMenuOpen = false"
                 ></div>
 
@@ -69,26 +69,19 @@ const toggleMenu = () => {
                 <div
                     v-if="isMenuOpen"
                     class="absolute top-24 left-1/2 -translate-x-1/2
-                 w-[90%]
-                 bg-[#f0fdfc]
-                 rounded-2xl
-                 shadow-lg
-                 p-6
-                 flex flex-col gap-4
-                 lg:hidden cursor-pointer"
+         w-[90%] bg-[#f0fdfc] rounded-2xl shadow-lg
+         p-6 flex flex-col gap-4 lg:hidden z-10"
                     @click.stop
                 >
-                    <router-link to="/aboutUs" @click="isMenuOpen = false">About us</router-link>
-                    <router-link to="/services" @click="isMenuOpen = false">Services</router-link>
-                    <router-link to="/projects" @click="isMenuOpen = false">Projects</router-link>
-                    <router-link to="/contact" @click="isMenuOpen = false">Contact</router-link>
+                    <a href="#aboutUs" @click="isMenuOpen = false">About us</a>
+                    <a href="#services" @click="isMenuOpen = false">Services</a>
+                    <a href="#projects" @click="isMenuOpen = false">Projects</a>
+                    <a href="#team" @click="isMenuOpen = false">Our team</a>
 
                     <a
-                        class="mt-4 w-full h-12
-                   bg-black text-white
-                   flex justify-center items-center
-                   rounded-[42px]"
-                        href="#"
+                        class="mt-4 w-full h-12 bg-black text-white
+             flex justify-center items-center rounded-[42px]"
+                        href="https://calendly.com/leafecom"
                     >
                         Book a call
                     </a>

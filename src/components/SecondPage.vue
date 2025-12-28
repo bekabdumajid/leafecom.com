@@ -3,7 +3,7 @@
 </script>
 
 <template>
-    <div class="flex pb-8 md:pb-20 justify-center bg-[#F8F9F4]">
+    <div class="flex pb-8 md:pb-20 justify-center bg-[#F8F9F4]" id="aboutUs">
         <div class="mt-10 md:mt-24 gap-10 sm:gap-20 flex flex-col">
             <div class="text-center px-7 space-y-6">
                 <h1 class="font-bold font-poppins text-3xl sm:text-4xl md:text-[56px] w-full">

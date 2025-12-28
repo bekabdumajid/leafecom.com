@@ -2,19 +2,21 @@
 </script>
 
 <template>
-    <section class="bg-[#e2e2fd] px-6 py-16">
+    <section class="bg-[#e2e2fd] px-6 py-16" id="services">
         <!-- MAIN CONTAINER -->
         <div class="max-w-[1260px] mx-auto flex flex-col gap-12 md:gap-20">
 
             <!-- TEXT BLOCK -->
             <div class="flex flex-col text-center gap-6 max-w-[900px] mx-auto">
                 <h1 class="font-bold font-poppins text-3xl sm:text-4xl md:text-[48px]">
-                    Why Purpose-Driven Brands Trust This Approach
+                    Driving Sustainable Growth for Ecommerce Brands
                 </h1>
 
                 <p class="text-base sm:text-lg text-gray-700">
-                    Because sustainability isn’t a trend — it’s a responsibility.
-                    We focus on clarity, honesty, and long-term value instead of quick wins.
+                    We help ecommerce brands grow profitably while staying aligned with long-term sustainability and
+                    brand responsibility.
+                    Our approach combines performance marketing with conscious decision-making — focused on results that
+                    last.
                 </p>
             </div>
 
@@ -62,13 +64,14 @@
 
                 <!-- COLUMN 3 -->
                 <div class="flex flex-col sm:flex-row md:flex-col gap-10">
-                    <div class="bg-[#FCF9E5] h-[220px] w-full sm:w-1/2 md:w-full rounded-3xl p-8 flex flex-col justify-between">
+                    <div
+                        class="bg-[#FCF9E5] h-[220px] w-full sm:w-1/2 md:w-full rounded-3xl p-8 flex flex-col justify-between">
                         <h2 class="text-3xl sm:text-xl md:text-2xl lg:text-4xl font-bold">
                             Sustainability-First Strategy
                         </h2>
-                            <p class="font-semibold text-[15px] sm:text-[17px] md:text-[16px] pt-4">
-                                Growth without compromising brand values
-                            </p>
+                        <p class="font-semibold text-[15px] sm:text-[17px] md:text-[16px] pt-4">
+                            Growth without compromising brand values
+                        </p>
                     </div>
 
                     <div class="w-full sm:w-1/2 sm:h-[220px] md:w-full">

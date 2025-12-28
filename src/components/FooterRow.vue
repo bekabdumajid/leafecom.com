@@ -19,26 +19,29 @@
             </div>
 
             <!-- Bottom section with copyright and social links -->
-            <div class="flex flex-col md:flex-row items-center justify-between border-t border-gray-700 pt-6 gap-4">
-                <span class="order-2 md:order-1 text-sm md:text-base">
+            <div class="flex flex-col sm:flex-row items-center justify-center border-t border-gray-700 pt-6 gap-4">
+                <span class="order-2 sm:order-1 text-sm md:text-base">
                     &copy; 2025 EcoAgency. All rights reserved.
                 </span>
 
-                <div class="order-1 md:order-2 flex gap-4 md:gap-6">
-                    <a class="hover:text-blue-400 flex items-center" href="#" target="_blank">
-                        <i class="fab fa-linkedin text-xl md:text-lg text-linkedin"></i>
-                        <span class="ml-2 hidden sm:inline">LinkedIn</span>
+                <div class="order-1 ml-5 flex gap-4">
+                    <a
+                        class="hover:text-blue-400 flex items-center"
+                        href="https://www.linkedin.com/in/muzaffar-fatkhiddinov-8365a039a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                        target="_blank">
+                        <i class="fab fa-linkedin text-xl text-linkedin"></i>
+                        <span class="ml-2">LinkedIn</span>
                     </a>
-                    <a class="hover:text-blue-500 flex items-center" href="https://www.facebook.com/share/19pZSqWooW/"
-                       target="_blank">
-                        <i class="fab fa-facebook text-xl md:text-lg text-facebook"></i>
-                        <span class="ml-2 hidden sm:inline">Facebook</span>
-                    </a>
-                    <a class="hover:text-pink-500 flex items-center"
-                       href="https://www.instagram.com/muzaffar_fatkhiddinov?igsh=MWN6YW85dmt1MzRqZA==" target="_blank">
-                        <i class="fab fa-instagram text-xl md:text-lg text-instagram"></i>
-                        <span class="ml-2 hidden sm:inline">Instagram</span>
-                    </a>
+                    <!--                    <a class="hover:text-blue-500 flex items-center" href="https://www.facebook.com/share/19pZSqWooW/"-->
+                    <!--                       target="_blank">-->
+                    <!--                        <i class="fab fa-facebook text-xl md:text-lg text-facebook"></i>-->
+                    <!--                        <span class="ml-2 hidden sm:inline">Facebook</span>-->
+                    <!--                    </a>-->
+                    <!--                    <a class="hover:text-pink-500 flex items-center"-->
+                    <!--                       href="https://www.instagram.com/muzaffar_fatkhiddinov?igsh=MWN6YW85dmt1MzRqZA==" target="_blank">-->
+                    <!--                        <i class="fab fa-instagram text-xl md:text-lg text-instagram"></i>-->
+                    <!--                        <span class="ml-2 hidden sm:inline">Instagram</span>-->
+                    <!--                    </a>-->
                 </div>
             </div>
         </div>
